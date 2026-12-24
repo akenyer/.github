@@ -17,6 +17,6 @@ never a private repository name (this repository is public).
 
 ## Recent Handoffs
 
-- **2026-12-17, Claude Code: self-updating profile.** Branch `feat/profile-self-updating`. Verified: 69 unit tests,
-  a real generation (3 repositories, 76 commits, 23 technologies), the leak check, byte-identical reruns. Not verified
-  before the merge: the workflows on GitHub (they need the two App keys in environment `stats`).
+- **2026-12-17, Claude Code: self-updating profile.** Branch `feat/profile-self-updating`, merged as #14. Verified: 69 unit tests,
+  a real generation (3 repositories, 76 commits, 23 technologies), the leak check, byte-identical reruns. The
+  daily workflow runs on GitHub with both Apps (green on 2026-12-24).

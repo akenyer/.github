@@ -1,6 +1,26 @@
-# .github
+<picture>
+  <img alt="A Kenyér – Több mint egy pékség..." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/banner.svg" width="100%">
+</picture>
 
-Az akenyer szervezet közös beállításai.
+<h1 align="center">.github</h1>
+
+<div align="center">
+
+**Az A Kenyér szervezet nyilvános profilja és közös beállításai.**<br>
+Innen jön a profiloldal, a biztonsági irányelv és a pull request sablon<br>
+a szervezet minden repójához.
+
+[![Profile](https://github.com/akenyer/.github/actions/workflows/profile.yml/badge.svg?branch=main)](https://github.com/akenyer/.github/actions/workflows/profile.yml)
+
+<kbd>Python</kbd>
+<kbd>SVG</kbd>
+<kbd>GitHub Actions</kbd>
+
+</div>
+
+<br>
+
+## ✦ Mi van benne
 
 | Fájl | Szerep |
 | --- | --- |
@@ -13,8 +33,18 @@ Az akenyer szervezet közös beállításai.
 | `CODEOWNERS` | Ennek a repónak a felelősei. |
 | `LICENSE` | Zárt forráskód, minden jog fenntartva. |
 
-A `SECURITY.md` és a `pull_request_template.md` alapértelmezett fájlok: a GitHub minden olyan repóban ezeket használja, amelynek nincs saját példánya. Ha egy repónak egyedi szabály kell, tegye a saját fájlját a gyökerébe vagy a `.github/` mappájába.
+## ✦ Hogyan működik
 
-A szervezet nem fogad külső hozzájárulást és issue-t: az issue-k minden repóban ki vannak kapcsolva, és ebben a repóban pull requestet csak a közreműködők nyithatnak. Biztonsági hibát a `SECURITY.md` szerint, privátban lehet jelezni.
+**Alapértelmezett fájlok.** A `SECURITY.md` és a `pull_request_template.md` közös: a GitHub minden olyan repóban ezeket használja, amelynek nincs saját példánya. Ha egy repónak egyedi szabály kell, tegye a saját fájlját a gyökerébe vagy a `.github/` mappájába.
 
-A repó nyilvános, mert a GitHub csak nyilvános `.github` repóból veszi az alapértelmezett fájlokat. Ezért ne kerüljön bele belső információ: szervernév, IP-cím, titok.
+**Zárt fejlesztés.** A szervezet nem fogad külső hozzájárulást és issue-t: az issue-k minden repóban ki vannak kapcsolva, és ebben a repóban pull requestet csak a közreműködők nyithatnak. Biztonsági hibát a `SECURITY.md` szerint, privátban lehet jelezni.
+
+**Nyilvános repó.** A repó nyilvános, mert a GitHub csak nyilvános `.github` repóból veszi az alapértelmezett fájlokat. Ezért ne kerüljön bele belső információ: szervernév, IP-cím, titok.
+
+<br>
+
+<div align="center">
+
+<sub>Az <a href="https://github.com/akenyer">A Kenyér</a> saját fejlesztése · Zárt forráskódú, minden jog fenntartva: <a href="LICENSE">LICENSE</a></sub>
+
+</div>

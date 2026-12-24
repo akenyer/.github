@@ -16,6 +16,7 @@ code, comments and these notes are in English.
 - `scripts/profile.py`: the generator and the leak check, with `TECH`, every technology the stack card may show.
   Reads the repositories, writes the whole README and its images, and checks every file under `profile/` and every
   tracked file.
+- `README.md`: what this repository is for, written by hand.
 - `SECURITY.md`, `pull_request_template.md`: defaults for every repository in the organization.
 - `tests/`: unit tests, synthetic data only.
 - `.github/workflows/profile.yml`: regenerates the profile every day at 04:47 UTC, on demand, and when `scripts/`,
@@ -62,6 +63,9 @@ No dependencies beyond Python 3.11+ and the GitHub CLI.
   file; the cards keep a `prefers-color-scheme: dark` source. Image URLs are absolute (`raw.githubusercontent.com`,
   `main`), as the profile has always used them, so a branch's README still shows the images of `main`.
 - New repositories get their technology topics (see "Definitions"), or the stack card will miss them.
+- Always keep `README.md` up to date: when a change affects a file, command or rule it describes, update it in the same
+  pull request. Keep it a short description in the design of the profile (banner, centered intro with `<kbd>` stack
+  chips, `## ✦` headings, bold lead-ins, footer). Tutorials belong in the GitHub wiki, not in the README.
 - **`main` and the bot:** changes reach `main` only through pull requests, with one exception the owner approved
   on 2026-12-17: the `publish` job of `profile.yml` commits the regenerated `profile/` to `main` directly, through
   the dedicated publisher App, the only bypass actor of the `main` ruleset. It never commits anything outside
