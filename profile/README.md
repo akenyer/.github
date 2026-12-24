@@ -31,12 +31,12 @@ a kódtól a release-ig, a backuptól a monitoringig.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-dark.svg">
-  <img alt="Számokban: 3 repository (2 privát · 1 nyilvános), 2 aktív projekt (saját, nem archivált), 93 commit (az elmúlt 12 hónapban), 8 nyelv (az aktív projektekben); frissítve: 2026. 12. 23." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
+  <img alt="Számokban: 3 repository (2 privát · 1 nyilvános), 2 aktív projekt (saját, nem archivált), 95 commit (az elmúlt 12 hónapban), 9 nyelv (az aktív projektekben); frissítve: 2026. 12. 24." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-dark.svg">
-  <img alt="Nyelvek: TypeScript 59,6%, Java 34,9%, HTML 2,0%, Shell 1,4%, CSS 0,9%, Jinja 0,8%, JavaScript 0,3%, Dockerfile 0,1%" src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-light.svg" width="100%">
+  <img alt="Nyelvek: TypeScript 59,3%, Java 34,8%, HTML 1,9%, Shell 1,5%, CSS 0,9%, Jinja 0,9%, Python 0,3%, Egyéb 0,3%" src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-light.svg" width="100%">
 </picture>
 
 <br>

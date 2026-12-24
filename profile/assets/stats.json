@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "org": "akenyer",
   "repositories": {
     "total": 3,
@@ -7,24 +7,24 @@
     "public": 1
   },
   "active_projects": 2,
-  "commits_12m": 93,
-  "language_count": 8,
+  "commits_12m": 95,
+  "language_count": 9,
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 59.6
+      "percent": 59.3
     },
     {
       "name": "Java",
-      "percent": 34.9
+      "percent": 34.8
     },
     {
       "name": "HTML",
-      "percent": 2.0
+      "percent": 1.9
     },
     {
       "name": "Shell",
-      "percent": 1.4
+      "percent": 1.5
     },
     {
       "name": "CSS",
@@ -32,15 +32,15 @@
     },
     {
       "name": "Jinja",
-      "percent": 0.8
+      "percent": 0.9
     },
     {
-      "name": "JavaScript",
+      "name": "Python",
       "percent": 0.3
     },
     {
-      "name": "Dockerfile",
-      "percent": 0.1
+      "name": "Other",
+      "percent": 0.3
     }
   ],
   "tech": [
